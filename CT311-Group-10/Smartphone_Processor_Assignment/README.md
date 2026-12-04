@@ -12,6 +12,7 @@
 5. Halima Gaudin Mavura   T24-03-24516
 6. Denis Alfredy Mtatiro  T24-03-18972
 7. George Elly Mwakatobe  T24-03-15085
+8. Yassin Ally Jabir      T23-03-14605
 
 ## Description
 
